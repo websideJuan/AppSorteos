@@ -1,5 +1,5 @@
 import { initApp } from './src/app.js';
-const winnersList = document.getElementById("winners-list");
+
 const listOfParticipants = [
   { id: 1, name: "Juan" },
   { id: 2, name: "Pedro" },
@@ -33,22 +33,4 @@ const listOfParticipants = [
   { id: 30, name: "Raul" },
 ];
 
-let showSlowTime = () => {
-  let i = 0;
-
-  let interval = setInterval(() => {
-    const rondomIndex = Math.floor(Math.random() * listOfParticipants.length);
-    if (i < listOfParticipants.length) {
-      winnersList.textContent = listOfParticipants[rondomIndex].name;
-      console.log(listOfParticipants[rondomIndex].name + " " + rondomIndex);
-      
-      
-      i++;
-    } else {
-      clearInterval(interval);
-    }
-  }, 100);
-};
-
-// showSlowTime();
 initApp();

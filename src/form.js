@@ -3,24 +3,24 @@ import { popup } from "./popup.js";
 const handlerForm = (e) => {
   e.preventDefault();
   const name = document.querySelector("#participants").value;
-  const formGroup = e.target.querySelector(".form-group");
+  const formGroup = e.target.parentElement;
 
-  if (name.trim() === "") {
+
+  if (!name.trim()) {
     popup({
       type: "error",
-      message: "Error al agregar participante",
+      message: "Error: El nombre no puede estar vacío",
       duration: 500,
     });
     return false;
   }
 
-  if (!name.trim()) {
-    return false;
-  }
-
   const p = document.createElement("p");
+  console.log(formGroup);
+  
   let count = formGroup.querySelectorAll("p").length + 1;
   p.textContent = `${count} - ${name}`;
+
   popup({
     type: "success",
     message: "Participante agregado con éxito",
@@ -28,8 +28,8 @@ const handlerForm = (e) => {
   });
 
   formGroup.appendChild(p);
-  e.target.reset();
-  return true;
+  formGroup.parentElement.reset();
+  return { id: count, name};
 };
 
 export default handlerForm;
