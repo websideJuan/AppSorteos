@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="lottery-title">
+        <img src="./public/tarjeta-de-regalo.png" alt="" />
+
+        <h1 class="title">
+          <span>App</span>
+          <span>Sorteos</span>
+        </h1>
+      </div>
+
+      <div class="lottery-box">
+        <form class="form-lottery" id="form-lottery">
+          <div class="form-group">
+            <label for="participants">Participantes</label>
+            <input
+              type="text"
+              id="participants"
+              placeholder="Ejemplo: Juan, Maria, Pedro"
+              class="input-lottery"
+            />
+          </div>
+
+          <!-- <div class="form-group">
+            <label for="winners-count">Número de ganadores:</label>
+            <input
+              type="number"
+              id="winners-count"
+              min="1"
+              placeholder="Ejemplo: 2"
+              class="input-lottery"
+            />
+          </div> -->
+
+          <button id="draw-button" class="button-lottery">
+            Realizar Sorteo
+          </button>
+        </form>
+
+        <!-- <div class="result-box">
+          <h2 class="result-title">Ganador:</h2>
+          <p id="winners-list" class="winners-list">Carlos peres</p>
+        </div> -->
+      </div>
+    </div>
+  </body>
+  <script type="module" src="./main.js"></script>
+</html>
